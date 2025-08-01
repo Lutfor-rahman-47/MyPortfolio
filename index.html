@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lutfor-Portfolio</title>
+  
+
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <span class="text-danger fs-1 gap-3">Lutfor</span><span class="text-white fs-1">Rahman</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5">
+          <li class="nav-item"><a class="nav-link active text-white" aria-current="page" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#education">Education</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#Achievement" id="navbarDropdown" role="button" data-bs-toggle="dropdown">Achievement</a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#Co-curricular">Co-curricular Activities</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#Competitive">Competitive Programming</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#Robotics">Robotics Achievement</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#Research">Research Achievement</a></li>
+            </ul>
+          </li>
+           <li class="nav-item"><a class="nav-link text-white" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#project">Project</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+    </div>
+    <div class="carousel-inner hero-background">
+      <div class="carousel-item active">
+        <img src="Mypic.jpg" class="d-block w-75 m-auto rounded" alt="image 1">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>I am a <span id="typed"></span></h5>
+        </div>
+      </div>
+      <div class="carousel-item bg-primary">
+        <img src="My_pic.jpg" class="d-block w-75 m-auto " alt="image 2">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</header>
+
+<section class="about py-5 bg-light" id="about">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-5 text-center">
+        <img src="Mypic.jpg" alt="Lutfor Rahman" class="img-fluid rounded-circle shadow-lg" data-aos="fade-right">
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <h2 class="text-primary fw-bold">About Me</h2>
+        <p class="text-muted">A passionate and dedicated ICT student at Mawlana Bhashani Science and Technology University with a strong foundation in programming, web development, and problem-solving. I am driven by a desire to leverage technology to create innovative solutions and am always eager to learn and grow in the ever-evolving world of tech.</p>
+        <div class="d-flex justify-content-center justify-content-lg-start">
+          <a href="#" class="btn btn-primary me-3">Download CV</a>
+          <a href="https://www.linkedin.com/in/lutfor-rahaman-a44652291/" target="_blank" class="btn btn-outline-primary">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="education pt-5" id="education">
+  <div class="container">
+    <h2 class="text-center text-info fw-bold mb-4" data-aos="zoom-in">🎓 My Education</h2>
+    <hr class="w-25 mx-auto mb-5">
+
+    <div class="row gy-4">
+
+      <!-- Bachelor's Degree -->
+      <div class="col-md-12" data-aos="fade-up" data-aos-delay="100">
+        <div class="card shadow border-0">
+          <div class="card-body">
+            <h4 class="card-title text-primary fw-bold">Bachelor of Science in Information and Communication Technology</h4>
+            <p class="card-text">
+              <strong>Institution:</strong> Mawlana Bhashani Science and Technology University<br>
+              <strong>Session:</strong> 2020-21<br>
+              <strong>Status:</strong> 2nd Year 2nd Semester Completed<br>
+              <strong>CGPA:</strong> 3.78
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Higher Secondary Certificate (HSC) -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="card shadow border-0">
+          <div class="card-body">
+            <h4 class="card-title text-success fw-bold">Higher Secondary Certificate (HSC)</h4>
+            <p class="card-text">
+              <strong>Institution:</strong> National College of Education<br>
+              <strong>Board:</strong> Dhaka<br>
+              <strong>Group:</strong> Science<br>
+              <strong>Result:</strong> GPA 4.58
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary School Certificate (SSC) -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="card shadow border-0">
+          <div class="card-body">
+            <h4 class="card-title text-warning fw-bold">Secondary School Certificate (SSC)</h4>
+            <p class="card-text">
+              <strong>Institution:</strong> Shah Farasat Ali High School<br>
+              <strong>Board:</strong> Comilla<br>
+              <strong>Group:</strong> Science<br>
+              <strong>Result:</strong> GPA 4.50
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="container my-5">
+  <label for="educationColorPicker" class="form-label">Change Education Section Background Color:</label>
+  <input type="color" id="educationColorPicker" class="form-control form-control-color" value="#ffffff" title="Choose your color">
+</div>
+
+<section class="about pt-5" id="Co-curricular">
+
+   <div class="container-fluid"> 
+    <div><h1 class="text-center text-warning" data-aos="zoom-in" data-aos-offset="100">Co-curricular Activities</h1>
+    </div>
+    <hr class="w-25 m-auto">
+    </div>
+
+  <div class="text-dark fs-5 p-4">
+    <p data-aos="fade-up" data-aos-delay="100">
+      Beyond my academic pursuits, I have a strong background in competitive sports, which has been instrumental in developing key professional skills. My involvement in football and cricket has provided me with a solid foundation in:
+    </p>
+    <ul data-aos="fade-up" data-aos-delay="200">
+      <li data-aos="fade-left" data-aos-delay="300"><strong>Teamwork and Collaboration:</strong> Actively contributed to team success in numerous inter-school and inter-university tournaments, fostering a collaborative and supportive environment.</li>
+      <li data-aos="fade-left" data-aos-delay="400"><strong>Leadership and Discipline:</strong> Developed strong leadership qualities and a disciplined approach to achieving goals, both on and off the field.</li>
+      <li data-aos="fade-left" data-aos-delay="500"><strong>Time Management and Resilience:</strong> Mastered the ability to balance academic responsibilities with a demanding athletic schedule, demonstrating effective time management and resilience under pressure.</li>
+      <li data-aos="fade-left" data-aos-delay="600"><strong>Sportsmanship and Dedication:</strong> Embraced the values of fair play, dedication, and perseverance, which I apply to all aspects of my personal and professional life.</li>
+    </ul>
+    <p data-aos="fade-up" data-aos-delay="700">
+      These experiences have not only kept me physically active but have also sharpened my mental focus and motivation, preparing me for the challenges of a professional career.
+    </p>
+  </div>
+
+</section>
+
+<div class="container my-5">
+  <label for="colorPicker" class="form-label">Change Section Background Color:</label>
+  <input type="color" id="colorPicker" class="form-control form-control-color" value="#ffffff" title="Choose your color">
+</div>
+
+
+
+<section class="about pt-5" id="Competitive">
+
+   <div class="container-fluid"> 
+    <div><h1 class="text-center text-success" data-aos="zoom-in" data-aos-offset="100">Competitive Programming</h1>
+    </div>
+    <hr class="w-25 m-auto">
+    </div>
+
+  <div class="text-primary fs-5 p-4" data-aos="fade-up">
+   <p>
+    I am a passionate competitive programmer, actively honing my problem-solving skills on platforms like Codeforces and UVa. While I am still on my journey to achieving top rankings, my dedication to competitive programming has significantly strengthened my abilities in algorithms, data structures, and logical reasoning. I thrive on the challenge of optimizing solutions and writing efficient, clean code under pressure.
+   </p>
+
+  </div>
+
+</section>
+
+<div class="container my-5">
+  <label for="competitiveColorPicker" class="form-label">Change Competitive Programming Section Background Color:</label>
+  <input type="color" id="competitiveColorPicker" class="form-control form-control-color" value="#ffffff" title="Choose your color">
+</div>
+
+
+<section class="about pt-5" id="Robotics">
+
+   <div class="container-fluid"> 
+    <div><h1 class="text-center text-danger" data-aos="zoom-in" data-aos-offset="100">Robotics</h1>
+    </div>
+    <hr class="w-25 m-auto">
+    </div>
+
+  <div class="text-secondary fs-5 p-4" data-aos="fade-up">
+   
+   <p>My journey into the world of robotics began with a hands-on IoT project where I developed a system to control lighting, detect objects, and manage water levels through a mobile application. This experience ignited my passion for automation and embedded systems. I am now actively seeking to expand my knowledge in robotics and hardware programming, with a strong desire to contribute to innovative and impactful projects in this field.</p>
+
+  </div>
+
+</section>
+
+
+<section class="about pt-5" id="Research">
+
+   <div class="container-fluid"> 
+    <div><h1 class="text-center text-info" data-aos="zoom-in" data-aos-offset="100">Research</h1>
+    </div>
+    <hr class="w-25 m-auto">
+    </div>
+
+ <div class="text-danger fs-5 p-4" data-aos="fade-up">
+     <p>
+    I am currently dedicating myself to research, building upon my initial explorations in the field. My prior experience includes a project involving the application of machine learning models to liver cancer data. While that work was not published, it provided me with a solid foundation in research methodologies. I am now actively engaged in research with the goal of producing high-quality publications.
+     </p> 
+  </div>
+
+</section>
+
+
+
+
+
+<section id="skills" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center text-primary fw-bold mb-4" data-aos="zoom-in">💼 My Skills</h2>
+    <hr class="w-25 mx-auto mb-5">
+
+    <div class="row text-center gy-4">
+      
+      <!-- Programming -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="p-4 shadow rounded bg-white border-start border-4 border-danger">
+          <h5 class="text-danger fw-bold mb-3">Programming</h5>
+          <ul class="list-unstyled fs-5">
+            <li>C</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>Java</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Web Development -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="p-4 shadow rounded bg-white border-start border-4 border-success">
+          <h5 class="text-success fw-bold mb-3">Web Development</h5>
+          <ul class="list-unstyled fs-5">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Bootstrap 5</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="p-4 shadow rounded bg-white border-start border-4 border-warning">
+          <h5 class="text-warning fw-bold mb-3">Tools & Technologies</h5>
+          <ul class="list-unstyled fs-8">
+            <li>Git & GitHub</li>
+            <li>VS Code</li>
+            <li>Ms Word</li>
+            <li>MS Excel</li>
+            <li>Colab </li>
+            <li>Google Sites</li>
+          </ul>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="project" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center text-success fw-bold mb-4" data-aos="zoom-in">🚀 My Projects</h2>
+    <hr class="w-25 mx-auto mb-5">
+
+    <div class="row g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="card shadow border-0">
+          <img src="Project Pic.png" class="card-img-top" alt="Project 1 Image">
+          <div class="card-body">
+            <h5 class="card-title text-primary fw-bold">E-commerce Website</h5>
+            <p class="card-text">A full-featured e-commerce platform built with HTML, CSS, Bootstrap, JavaScript, and PHP/MySQL. The website allows users to browse products, add items to their cart, and complete secure online payments. Key features include user authentication, product search and filtering, order management, and an admin dashboard for inventory control.</p>
+           <a href="#" class="btn btn-success">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="card shadow border-0">
+          <img src="Screenshot 2025-06-23 000605.png" class="card-img-top" alt="Project 2 Image">
+          <div class="card-body">
+            <h5 class="card-title text-primary fw-bold">Traffic Signal Simulation</h5>
+            <p class="card-text">A console-based traffic signal simulation developed in C++. This project accurately models the behavior of a real-world traffic light system, including the standard red, yellow, and green light phases. The simulation incorporates timing functions and logical conditions to manage traffic flow at an intersection, demonstrating a strong understanding of control structures and algorithms.</p>
+           <a href="traffic-simulation.html" class="btn btn-primary">View Simulation</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    
+
+
+ <section class="bg-light pt-5 text-center" id="contact">
+
+  <div class="container">
+    <!-- Section Heading -->
+    <h1 class="text-center text-success" data-aos="zoom-in" data-aos-offset="100">Contact Me</h1>
+    <hr class="w-25 mx-auto">
+
+    <!-- Contact Info Centered -->
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-6">
+        <h5><strong>Get in Touch</strong></h5>
+        <p>Email: <a href="mailto:it21047@mbstu.ac.bd">it21047@mbstu.ac.bd</a></p>
+        <p>Phone: +880-1735637626</p>
+        <p>Location: Tangail, Dhaka, Bangladesh</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/lutfor-rahaman-a44652291/" target="_blank">Lutfor Rahaman</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact-form" class="bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-7 p-4 bg-white shadow rounded">
+        <form action="https://formsubmit.co/it21047@mbstu.ac.bd" method="POST">
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea class="form-control" id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <!-- Optional: Disable CAPTCHA -->
+          <input type="hidden" name="_captcha" value="false">
+
+          <!-- Optional: Redirect after success -->
+          <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you.html">
+
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+<script>
+  var typed = new Typed('#typed', {
+    strings: ['Student', 'Developer', 'Programmer'],
+    typeSpeed: 50,
+    backSpeed: 50,
+    loop: true
+  });
+
+  const colorPicker = document.getElementById('colorPicker');
+  const coCurricularSection = document.getElementById('Co-curricular');
+  const educationSection = document.getElementById('education');
+  const educationColorPicker = document.getElementById('educationColorPicker');
+  const competitiveSection = document.getElementById('Competitive');
+  const competitiveColorPicker = document.getElementById('competitiveColorPicker');
+
+  colorPicker.addEventListener('input', (event) => {
+    coCurricularSection.style.backgroundColor = event.target.value;
+  });
+
+  educationColorPicker.addEventListener('input', (event) => {
+    educationSection.style.backgroundColor = event.target.value;
+  });
+
+  competitiveColorPicker.addEventListener('input', (event) => {
+    competitiveSection.style.backgroundColor = event.target.value;
+  });
+</script>
+</body>
+</html>
